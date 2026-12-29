@@ -4,7 +4,7 @@ By XNORNeko.
 - A modified version/fork of Terraphantm's MSx70 Flasher (https://github.com/terraphantm/MSx70-Flasher). It uses EdiabasLib by uholeschak (https://github.com/uholeschak/ediabaslib).
 Thank you so much Terraphantm and uholeschak for all of the source code, it has helped immensely in this (and the MS45 flasher) project.
 
-!!!!ADDS FAST FLASHING OPTION, CHECKING CODES, CLEARING ADAPTATIONS, AND NO MORE FUEL PUMP ON DURING FLASHES!!!!
+!!ADDS FAST FLASHING OPTION, CHECKING CODES, CLEARING ADAPTATIONS, AND NO MORE FUEL PUMP ON DURING FLASHES!!
 
 Supported DMEs:
 - MSV70
